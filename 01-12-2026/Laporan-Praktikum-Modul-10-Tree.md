@@ -16,6 +16,7 @@ Fungsi rekursif adalah subprogram yang memanggil dirinya sendiri selama suatu sy
 #### 2. Pengertian dan Karakteristik Tree
 
 Secara sederhana, _tree_ dapat dibayangkan sebagai kumpulan simpul (_node_) yang saling terhubung tanpa membentuk jalur melingkar (sirkuit) [[1]](http://repository.uinsu.ac.id/9717/2/Diktat%20Struktur%20Data.pdf). Suatu struktur data _tree_ memiliki tiga ciri utama:
+
 - Jika belum berisi satu simpul pun, maka disebut _empty tree_ (pohon kosong).
 - Hanya ada satu simpul paling atas yang tidak memiliki pendahulu, dan simpul ini disebut akar (_root_).
 - Setiap simpul lain di bawah akar pasti hanya memiliki tepat satu simpul pendahulu (_parent_).
@@ -23,6 +24,7 @@ Secara sederhana, _tree_ dapat dibayangkan sebagai kumpulan simpul (_node_) yang
 #### 3. Terminologi pada Struktur Data Tree
 
 Dalam membaca dan mengelola _tree_, terdapat beberapa istilah umum yang sering dipakai [[1]](http://repository.uinsu.ac.id/9717/2/Diktat%20Struktur%20Data.pdf):
+
 - **Parent dan Child:** Simpul yang berada satu tingkat di atas disebut orang tua (_parent_), sedangkan simpul di bawahnya yang terhubung langsung disebut anak (_child_).
 - **Sibling:** Simpul-simpul yang memiliki orang tua (_parent_) yang sama.
 - **Path (Lintasan):** Urutan simpul yang dilewati dari satu simpul menuju simpul lainnya.
@@ -41,6 +43,7 @@ _Binary Tree_ (pohon biner) adalah _tree_ yang setiap simpulnya hanya boleh memi
 #### 2. Operasi Dasar pada Binary Search Tree
 
 Agar data di dalam BST bisa dikelola dengan baik, terdapat beberapa operasi dasar yang sering digunakan [[5]](https://socs.binus.ac.id/2017/05/10/implementasi-insert-pada-binary-search-tree-dengan-single-dan-double-pointer/):
+
 - **Insert:** Menambahkan simpul baru mulai dari _root_. Jika data lebih kecil maka diarahkan ke cabang kiri, dan jika lebih besar diarahkan ke cabang kanan sampai menemukan posisi kosong.
 - **Search:** Mencari nilai tertentu mulai dari _root_ dengan membandingkan nilai yang dicari ke kiri atau ke kanan hingga ketemu atau mencapai `NULL` [[4]](https://ejournal.ust.ac.id/KAKIFIKOM/article/view/1794).
 - **Delete:** Menghapus simpul dengan memperhatikan tiga kondisi, yaitu jika simpul berupa _leaf_ (langsung dihapus), memiliki satu anak (anak langsung menggantikan posisi _parent_), atau memiliki dua anak (digantikan oleh nilai pengganti dari cabang kiri atau kanan agar aturan BST tetap terjaga).
@@ -49,6 +52,7 @@ Agar data di dalam BST bisa dikelola dengan baik, terdapat beberapa operasi dasa
 #### 3. Traversal pada Binary Tree
 
 _Traversal_ adalah proses mengunjungi seluruh simpul yang ada di dalam _binary tree_ satu per satu secara teratur menggunakan cara rekursif [[3]](https://journal.stiestekom.ac.id/index.php/mifortekh/article/view/742). Ada tiga cara penelusuran utama:
+
 - **Pre-Order (Root, Left, Right):** Mengunjungi simpul saat ini (_root_) terlebih dahulu, lalu menelusuri cabang kiri, kemudian cabang kanan.
 - **In-Order (Left, Root, Right):** Menelusuri cabang kiri terlebih dahulu, lalu mengunjungi _root_, kemudian cabang kanan. Khusus pada BST, hasil cetak _in-order_ akan otomatis terurut dari nilai terkecil sampai terbesar.
 - **Post-Order (Left, Right, Root):** Menelusuri cabang kiri lebih dulu, dilanjutkan ke cabang kanan, dan mengunjungi _root_ paling terakhir.
@@ -782,7 +786,7 @@ Pada file `main.cpp` ini, saya mengikuti urutan data yang diberikan pada Gambar 
 
 ### Output Unguided 1 :
 
-![Screenshot Output Unguided 1](https://github.com/Yudwitama-Ahlan/Praktikum-Struktur-Data/blob/main/01-12-2026/Unguided/Output/Unguided-One.png?raw=true)
+![Screenshot Output Unguided 1](https://github.com/Yudwitama-Ahlan/Praktikum-Struktur-Data/blob/main/01-12-2026/Unguided/Unguided-One/Output/Unguided-One.png?raw=true)
 
 Dari pengujian Unguided 1, program menampilkan baris `Hello World` diikuti deretan angka `1 - 2 - 3 - 4 - 5 - 6 - 7 -`. Meskipun angka `6` dimasukkan dua kali di `main.cpp`, fungsi `insertNode` tidak memasukkan data yang sudah ada di dalam pohon sehingga angka `6` hanya muncul satu kali. Selain itu, meskipun urutan masuk datanya acak, hasil cetak menggunakan `printInorder` otomatis tampil berurutan dari angka paling kecil sampai paling besar sesuai sifat dasar _Binary Search Tree_.
 
@@ -933,7 +937,7 @@ Pada `main.cpp`, saya menyisipkan data yang sama seperti Unguided 1 mengikuti sk
 
 ### Output Unguided 2 :
 
-![Screenshot Output Unguided 2](https://github.com/Yudwitama-Ahlan/Praktikum-Struktur-Data/blob/main/01-12-2026/Unguided/Output/Unguided-Two.png?raw=true)
+![Screenshot Output Unguided 2](https://github.com/Yudwitama-Ahlan/Praktikum-Struktur-Data/blob/main/01-12-2026/Unguided/Unguided-Two/Output/Unguided-Two.png?raw=true)
 
 Hasil program Unguided 2 menunjukkan urutan _in-order_ `1 - 2 - 3 - 4 - 5 - 6 - 7 -`, dengan nilai `kedalaman : 5`, `jumlah Node : 7`, dan `total : 28`. Nilai kedalaman `5` diperoleh karena jalur terpanjang dari akar ke daun melewati lima simpul (`1 -> 2 -> 6 -> 4 -> 3` atau `1 -> 2 -> 6 -> 4 -> 5`). Jumlah simpul bernilai `7` karena duplikat angka `6` tidak dimasukkan ulang, dan nilai total `28` berasal dari hasil penjumlahan `1 + 2 + 3 + 4 + 5 + 6 + 7`. Hasil ini cocok persis dengan contoh keluaran pada Gambar 10-17 di modul.
 
@@ -1077,7 +1081,7 @@ Pada file `main.cpp`, agar bentuk pohon yang terbentuk sesuai persis dengan Gamb
 
 ### Output Unguided 3 :
 
-![Screenshot Output Unguided 3](https://github.com/Yudwitama-Ahlan/Praktikum-Struktur-Data/blob/main/01-12-2026/Unguided/Output/Unguided-Three.png?raw=true)
+![Screenshot Output Unguided 3](https://github.com/Yudwitama-Ahlan/Praktikum-Struktur-Data/blob/main/01-12-2026/Unguided/Unguided-Three/Output/Unguided-Three.png?raw=true)
 
 Dari keluaran Unguided 3, hasil penelusuran _Pre-Order_ menghasilkan `6 - 4 - 2 - 1 - 3 - 5 - 7 -`, karena kunjungan dimulai dari akar `6`, turun terus ke cabang kiri (`4`, `2`, `1`), lalu ke anak kanan terdekat (`3`, `5`), dan diakhiri cabang kanan akar (`7`). Sementara itu, hasil _Post-Order_ menghasilkan `1 - 3 - 2 - 5 - 4 - 7 - 6 -`, karena program selalu menyelesaikan cetak seluruh anak kiri dan anak kanan terlebih dahulu sebelum mencetak orang tuanya, sehingga simpul akar `6` tampil paling terakhir.
 
