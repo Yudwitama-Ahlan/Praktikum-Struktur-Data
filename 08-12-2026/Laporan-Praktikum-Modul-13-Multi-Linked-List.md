@@ -1602,7 +1602,7 @@ Pada `main.cpp` ini, saya membagi pengujian ke dalam lima tahap tanpa masukan pe
 
 ### Output Unguided 1 :
 
-![Screenshot Output Unguided 1](https://github.com/Yudwitama-Ahlan/Praktikum-Struktur-Data/blob/main/08-12-2026/Unguided/Unguided-One/Output/Unguided-One.png?raw=true)
+![Screenshot Output Unguided 1](https://github.com/Yudwitama-Ahlan/Praktikum-Struktur-Data/tree/main/08-12-2026/Unguided/Unguided-One/Output/Unguided-One.png?raw=true)
 
 Dari hasil menjalankan `Unguided-One.exe`, pada tahap pertama terlihat list induk awalnya kosong (`Ya`), lalu terisi `Induk 1 -> Anak (3): 11, 12, 13`, `Induk 2 -> Anak (0): (tidak ada anak)`, dan `Induk 3 -> Anak (2): 31, 32` dengan `Jumlah induk: 3`, `Jumlah anak induk 1: 3`, dan `Anak induk 2 kosong: Ya`. Pada tahap kedua, seluruh fungsi pencarian menghasilkan nilai yang tepat, termasuk `findBefore induk 3` mengembalikan `Induk 2` dan `findBeforeAnak sebelum 12 di induk 1` mengembalikan `Anak 11`. Pada tahap ketiga, penghapusan anak lewat induk mengosongkan seluruh anak pada `Induk 1` (`12`, `11`, `13`) dan menyisakan anak `32` pada `Induk 3` setelah `delPAnak(31)`. Pada tahap keempat, setelah menambahkan `Induk 4` dan `Induk 5` beserta anaknya lalu menjalankan `delFirst` (`1`), `delAfter` setelah `2` (`3`), `delLast` (`5`), dan `delP` (`4`), hanya tersisa `Induk 2` yang tanpa anak. Terakhir, setelah menambah `Induk 6` beranak `61` dan memanggil `delAll`, program mencetak `List induk kosong` dengan `List induk kosong akhir : Ya` dan `Jumlah induk : 0`.
 
@@ -1623,6 +1623,7 @@ Type List <
 ```
 
 Terdapat 11 fungsi/prosedur untuk ADT `circularlist`:
+
 - `procedure CreateList( input/output L : List )`
 - `function alokasi( x : infotype ) -> address`
 - `procedure dealokasi( input/output P : address )`
