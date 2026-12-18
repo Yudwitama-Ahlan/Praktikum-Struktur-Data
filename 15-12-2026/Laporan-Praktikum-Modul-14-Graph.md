@@ -625,9 +625,7 @@ int main()
 
 ### Output Unguided 1 :
 
-##### Output 1
-
-##### Output 2
+![Screenshot Output Unguided 1](https://github.com/Yudwitama-Ahlan/Praktikum-Struktur-Data/blob/main/15-12-2026/Output/Unguided-One.png?raw=true)
 
 ### 2. Buatlah prosedur untuk menampilkan hasil penelusuran DFS. Prosedur: `PrintDFS(Graph G, adrNode N);`
 
@@ -864,9 +862,7 @@ int main()
 
 ### Output Unguided 2 :
 
-##### Output 1
-
-##### Output 2
+![Screenshot Output Unguided 2](https://github.com/Yudwitama-Ahlan/Praktikum-Struktur-Data/blob/main/15-12-2026/Output/Unguided-Two.png?raw=true)
 
 ### 3. Buatlah prosedur untuk menampilkan hasil penelusuran DFS. Prosedur: `PrintBFS(Graph G, adrNode N);`
 
@@ -1100,9 +1096,7 @@ int main()
 
 ### Output Unguided 3 :
 
-##### Output 1
-
-##### Output 2
+![Screenshot Output Unguided 3](https://github.com/Yudwitama-Ahlan/Praktikum-Struktur-Data/blob/main/15-12-2026/Output/Unguided-Three.png?raw=true)
 
 ## Kesimpulan
 
